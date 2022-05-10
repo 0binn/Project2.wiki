@@ -12,7 +12,8 @@ stat() 사용 예시는 아래와 같다.
   
 int file = stat(filepath, stat &);
 
-# test
+
+
 
   
 
