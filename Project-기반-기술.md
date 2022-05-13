@@ -43,7 +43,7 @@ struct tm* localtime은 시 정보가 들어가는 구조체 포인터로,
 구조체 변수인 tm_mon, tm_mday를 이용해 각 파일의 date를 비교할 수 있다. 
 월을 먼저 비교한뒤 날을 비교해 date가 더 빠른 것을 출력해준다. 
 
-#timecmp
+# timecmp
 struct tm* localtime : 시간 정보가 들어가는 구조체 포인터이다.
 구조체 변수 내
 int tm_min;
