@@ -11,3 +11,7 @@ int stat(const char *path, struct stat *buf)
 stat() 사용 예시는 아래와 같다.
 
 int file = stat(filepath, stat &);
+
+# data 비교
+struct tm* localtime은 시 정보가 들어가는 구조체 포인터로, 
+구조체 변수인 tm_mon, tm_mday를 이용해 각 파일의 date를 비교할 수 있습니다.
