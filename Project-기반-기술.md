@@ -25,7 +25,7 @@ sizecmp 함수는 stat 구조체 내에 있는 변수 중 st_size 변수 값을 
 조건문 3개를 작성하여 각 상황에 따른 size compare 결과를 출력해준다.
 
 ex)
->size compare
+>size compare  
 >size are equal
 
 # blockcmp
@@ -35,7 +35,7 @@ blockcmp 함수는 stat 구조체 내에 있는 변수 중 st_block 변수 값�
 조건문 3개를 작성하여 각 상황에 따른 size compare 결과를 출력해준다.  
 
 ex)
->block compare
+>block compare  
 >text1 is bigger
 
 # date 비교
