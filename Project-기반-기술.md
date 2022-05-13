@@ -18,11 +18,7 @@ tm struct의 localtime 은 시간 정보가 들어가는 구조체 포인터로 
 
 struct tm *localtime(const time_t* timep);
 
-# data 비교
-struct tm* localtime은 시 정보가 들어가는 구조체 포인터로, 
-구조체 변수인 tm_mon, tm_mday를 이용해 각 파일의 date를 비교할 수 있다.
-
-#sizecmp
+# sizecmp
 
 sizecmp 함수는 stat 구조체 내에 있는 변수 중 st_size 변수 값을 활용한다.
 2개의 정수형 변수에 각 text 파일의 size를 저장한 후 두 개의 값을 비교한다.
@@ -32,7 +28,7 @@ ex)
 >size compare
 >size are equal
 
-#blockcmp
+# blockcmp
 
 blockcmp 함수는 stat 구조체 내에 있는 변수 중 st_block 변수 값을 활용한다.
 2개의 정수형 변수에 각 text 파일의 block size를 저장한 후 두 개의 값을 비교한다.
@@ -41,3 +37,7 @@ blockcmp 함수는 stat 구조체 내에 있는 변수 중 st_block 변수 값�
 ex)
 >block compare
 >text1 is bigger
+
+# date 비교
+struct tm* localtime은 시 정보가 들어가는 구조체 포인터로, 
+구조체 변수인 tm_mon, tm_mday를 이용해 각 파일의 date를 비교할 수 있다.
