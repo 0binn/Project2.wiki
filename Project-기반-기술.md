@@ -13,7 +13,7 @@ stat() 사용 예시는 아래와 같다.
 int file = stat(filepath, stat &);
 
 # filetime
-filetime은 파일의 시간 정보를 가져오는 함수이며, tm 구조체의 localtime를 이용하여 구현한다.
+filetime은 파일의 시간 정보를 가져오는 함수이며, tm 구조체의 localtime를 이용하여 구현한다.  
 tm struct의 localtime 은 시간 정보가 들어가는 구조체 포인터로 원형은 다음과 같다.
 
 struct tm *localtime(const time_t* timep);
